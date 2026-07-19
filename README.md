@@ -1,5 +1,10 @@
 <div align="center">
-
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Vaibhavi%20Ghule&fontColor=ffffff&fontSize=50&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20LLMs%20%7C%20RAG%20%7C%20FastAPI&descAlignY=58&descSize=18"
+    alt="Header"
+  />
+</p>
 # 👋 Hi, I'm **Vaibhavi Ghule**
 
 ### 🤖 AI Engineer | Generative AI | Multi-Agent AI | LLMs | RAG | FastAPI
