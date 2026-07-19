@@ -1,159 +1,149 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=6,11,20,24&text=VAIBHAVI%20GHULE&fontColor=00F7FF&fontSize=52&animation=fadeIn"/>
+# Vaibhavi Ghule
 
-# ⚡ CYBERPUNK AI ENGINEER ⚡
+### AI Engineer • Generative AI • Multi-Agent AI • LLMs • RAG • FastAPI
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=900&lines=Initializing+AI+Core...;Generative+AI+Engineer;Building+Autonomous+AI+Agents;LLMs+%7C+RAG+%7C+FastAPI;Welcome+To+The+Neural+Network"/>
+Building intelligent AI applications with modern LLMs, autonomous agents, and scalable backend systems.
 
-![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00F7FF&style=for-the-badge)
+[LinkedIn](https://www.linkedin.com/in/vaibhavi-ghule) •
+[GitHub](https://github.com/YOUR_GITHUB_USERNAME) •
+📧 vaibhavighule1203@gmail.com
+
+---
 
 </div>
 
----
+## About
 
-# > SYSTEM.STATUS
+I am an AI Engineer focused on building production-ready AI systems powered by Large Language Models, Retrieval-Augmented Generation (RAG), and Multi-Agent AI.
 
-```yaml
-NAME: Vaibhavi Ghule
-ROLE: AI Engineer
-STATUS: ONLINE
-LOCATION: India
-MODE: BUILDING THE FUTURE
-```
+My interests include intelligent automation, AI agents, backend engineering, and deploying scalable AI applications.
 
 ---
 
-# > ABOUT.exe
+## Tech Stack
 
-```python
-class AIEngineer:
+### Languages
 
-    def __init__(self):
-        self.name = "Vaibhavi Ghule"
-        self.role = "AI Engineer"
+- Python
+- SQL
+- Java (Basics)
+- C++
 
-        self.skills = [
-            "Generative AI",
-            "LLMs",
-            "RAG",
-            "Multi-Agent AI",
-            "FastAPI",
-            "Python",
-            "Machine Learning",
-            "Deep Learning"
-        ]
+### AI & Machine Learning
 
-    def mission(self):
-        return "Creating intelligent systems for the next generation."
-```
+- Generative AI
+- Large Language Models (LLMs)
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Transformers
+- Hugging Face
+- OpenAI API
+- LangChain
+- LangGraph
+- Multi-Agent AI
+- Machine Learning
+- Deep Learning
 
----
+### Backend
 
-# > TECH MATRIX
+- FastAPI
+- Flask
+- Django
+- REST APIs
 
-<p align="center">
+### Databases
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,docker,postgres,mysql,git,github,vscode,linux"/>
+- PostgreSQL
+- MySQL
+- FAISS
+- Vector Databases
 
-</p>
+### Tools
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/OpenAI-00F7FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangChain-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangGraph-FF0080?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD700?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-00E5FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Transformers-FF4D6D?style=for-the-badge"/>
-
-</p>
-
----
-
-# > ACTIVE PROJECTS
-
-🧠 AI HRMS Recruitment Agent
-
-🌍 AI Travel Planner
-
-🤖 Enterprise RAG Chatbot
-
-⚡ FastAPI AI Backend
-
-🚀 Multi-Agent AI Systems
+- Git
+- GitHub
+- Docker
+- VS Code
+- Linux
 
 ---
 
-# > GITHUB ANALYTICS
+## Featured Projects
 
-<p align="center">
+### AI Travel Planner
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+An intelligent Multi-Agent AI system that generates personalized travel itineraries with weather insights, hotel recommendations, flight planning, and budget optimization.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+**Tech Used**
 
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
+Python • FastAPI • LangGraph • OpenAI • PostgreSQL
 
 ---
 
-# > NEURAL ACTIVITY
+### AI HRMS Recruitment Agent
 
-<p align="center">
+An AI-powered recruitment platform capable of generating job descriptions, screening resumes, scheduling interviews, and evaluating candidates using LLMs and RAG.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+**Tech Used**
 
-</p>
-
----
-
-# > ACHIEVEMENTS
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&row=1&column=7&no-frame=true"/>
-
-</p>
+Python • FastAPI • LangChain • OpenAI • FAISS
 
 ---
 
-# > CONNECT
+### Enterprise RAG Chatbot
 
-<p align="center">
+A context-aware chatbot capable of answering questions from enterprise documents using embeddings and Retrieval-Augmented Generation.
 
-<a href="https://www.linkedin.com/in/vaibhavi-ghule">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
+**Tech Used**
 
-<a href="mailto:vaibhavighule1203@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+Python • FastAPI • LangChain • FAISS • OpenAI
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
+---
 
-</p>
+## Certifications
+
+- IBM AI Engineering
+- Generative AI
+- Machine Learning
+- Deep Learning
+- Python Programming
+
+---
+
+## Currently Learning
+
+- Agentic AI
+- Model Context Protocol (MCP)
+- AI Workflows
+- Fine-tuning LLMs
+- Multimodal AI
+
+---
+
+## GitHub Statistics
+
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true)
+
+---
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/vaibhavi-ghule
+- GitHub: https://github.com/YOUR_GITHUB_USERNAME
+- Email: vaibhavighule1203@gmail.com
 
 ---
 
 <div align="center">
 
-```text
-██████╗ ██╗   ██╗██╗██╗     ██████╗
-██╔══██╗██║   ██║██║██║     ██╔══██╗
-██████╔╝██║   ██║██║██║     ██║  ██║
-██╔══██╗██║   ██║██║██║     ██║  ██║
-██████╔╝╚██████╔╝██║███████╗██████╔╝
-╚═════╝  ╚═════╝ ╚═╝╚══════╝╚═════╝
-```
+**Thanks for visiting my profile.**
 
-### ⚡ BUILD • HACK • LEARN • EVOLVE ⚡
+*"Building AI that creates real-world impact."*
 
 </div>
