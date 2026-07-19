@@ -1,8 +1,8 @@
 <div align="center">
-<p align="center">
+  <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Vaibhavi%20Ghule&fontColor=ffffff&fontSize=50&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20LLMs%20%7C%20RAG%20%7C%20FastAPI&descAlignY=58&descSize=18"
-    alt="Header"
+    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:00C6FF,25:7F5AF0,50:FF4D8D,75:FFB703,100:00E676&text=Vaibhavi%20Ghule&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20•%20Generative%20AI%20•%20Building%20the%20Future&descAlignY=58"
+    alt="Rainbow AI Banner"
   />
 </p>
 # 👋 Hi, I'm **Vaibhavi Ghule**
