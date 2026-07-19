@@ -1,149 +1,175 @@
 <div align="center">
 
-# Vaibhavi Ghule
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7DD3FC,50:38BDF8,100:0EA5E9&height=220&section=header&text=Vaibhavi%20Ghule&fontSize=46&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20|%20Generative%20AI%20|%20Multi-Agent%20AI&descAlignY=70"/>
 
-### AI Engineer • Generative AI • Multi-Agent AI • LLMs • RAG • FastAPI
+# 👋 Hello, I'm Vaibhavi Ghule
 
-Building intelligent AI applications with modern LLMs, autonomous agents, and scalable backend systems.
+### Building Intelligent AI Products with LLMs, RAG & Autonomous Agents
 
-[LinkedIn](https://www.linkedin.com/in/vaibhavi-ghule) •
-[GitHub](https://github.com/YOUR_GITHUB_USERNAME) •
-📧 vaibhavighule1203@gmail.com
+<p>
 
----
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vaibhavi-ghule">
+<img src="https://img.shields.io/badge/LinkedIn-38BDF8?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:vaibhavighule1203@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-7DD3FC?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=AI+Engineer;Generative+AI+Developer;Building+LLM+Applications;FastAPI+Developer;Multi-Agent+AI"/>
 
 </div>
 
-## About
+---
 
-I am an AI Engineer focused on building production-ready AI systems powered by Large Language Models, Retrieval-Augmented Generation (RAG), and Multi-Agent AI.
+# 💎 About Me
 
-My interests include intelligent automation, AI agents, backend engineering, and deploying scalable AI applications.
+I'm an **AI Engineer** passionate about designing intelligent applications using **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **Multi-Agent AI**, and scalable backend systems with **FastAPI**.
+
+I enjoy building AI solutions that automate workflows, enhance productivity, and solve real-world challenges.
 
 ---
 
-## Tech Stack
+# ☁️ Tech Stack
 
-### Languages
+### Programming
 
-- Python
-- SQL
-- Java (Basics)
-- C++
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp"/>
+</p>
 
 ### AI & Machine Learning
 
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Transformers
-- Hugging Face
-- OpenAI API
-- LangChain
-- LangGraph
-- Multi-Agent AI
-- Machine Learning
-- Deep Learning
+<p>
+
+<img src="https://img.shields.io/badge/OpenAI-SkyBlue?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LangChain-38BDF8?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LangGraph-7DD3FC?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LLMs-38BDF8?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/HuggingFace-7DD3FC?style=for-the-badge"/>
+
+</p>
 
 ### Backend
 
-- FastAPI
-- Flask
-- Django
-- REST APIs
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask"/>
+</p>
 
-### Databases
+### Database
 
-- PostgreSQL
-- MySQL
-- FAISS
-- Vector Databases
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql"/>
+</p>
 
 ### Tools
 
-- Git
-- GitHub
-- Docker
-- VS Code
-- Linux
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux"/>
+</p>
 
 ---
 
-## Featured Projects
+# 🚀 Featured Projects
 
-### AI Travel Planner
+## 🤖 AI Travel Planner
 
-An intelligent Multi-Agent AI system that generates personalized travel itineraries with weather insights, hotel recommendations, flight planning, and budget optimization.
+✔ Multi-Agent AI
 
-**Tech Used**
+✔ FastAPI
 
-Python • FastAPI • LangGraph • OpenAI • PostgreSQL
+✔ LangGraph
 
----
+✔ OpenAI
 
-### AI HRMS Recruitment Agent
-
-An AI-powered recruitment platform capable of generating job descriptions, screening resumes, scheduling interviews, and evaluating candidates using LLMs and RAG.
-
-**Tech Used**
-
-Python • FastAPI • LangChain • OpenAI • FAISS
+✔ PostgreSQL
 
 ---
 
-### Enterprise RAG Chatbot
+## 🧠 AI HRMS Recruitment Agent
 
-A context-aware chatbot capable of answering questions from enterprise documents using embeddings and Retrieval-Augmented Generation.
+✔ Resume Screening
 
-**Tech Used**
+✔ Interview Automation
 
-Python • FastAPI • LangChain • FAISS • OpenAI
+✔ RAG
 
----
+✔ FastAPI
 
-## Certifications
-
-- IBM AI Engineering
-- Generative AI
-- Machine Learning
-- Deep Learning
-- Python Programming
+✔ OpenAI
 
 ---
 
-## Currently Learning
+## 💬 Enterprise RAG Chatbot
 
-- Agentic AI
-- Model Context Protocol (MCP)
-- AI Workflows
-- Fine-tuning LLMs
-- Multimodal AI
+✔ Document QA
 
----
+✔ Vector Search
 
-## GitHub Statistics
+✔ FAISS
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
+✔ LangChain
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true)
+✔ LLMs
 
 ---
 
-## Connect
+# 📜 Certifications
 
-- LinkedIn: https://www.linkedin.com/in/vaibhavi-ghule
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- Email: vaibhavighule1203@gmail.com
+🏅 IBM AI Engineering
+
+🏅 Generative AI
+
+🏅 Machine Learning
+
+🏅 Deep Learning
+
+🏅 Python Programming
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true"/>
+
+</p>
+
+---
+
+# 🌐 Connect
+
+- 💼 LinkedIn: https://www.linkedin.com/in/vaibhavi-ghule
+- 📧 Email: vaibhavighule1203@gmail.com
+- 💻 GitHub: https://github.com/YOUR_GITHUB_USERNAME
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile.**
+### ⭐ Creating Intelligent Systems That Make an Impact
 
-*"Building AI that creates real-world impact."*
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=38BDF8"/>
 
 </div>
